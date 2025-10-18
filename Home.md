@@ -1,4 +1,4 @@
-# 👋 Hi there! I'm Aibatbek uulu Amandyk
+# 👋 Hi there! I'm Kubanychbekov Bektur
 
 💻 **Python Backend Developer | API Engineer | Automation Enthusiast**
 
@@ -32,7 +32,7 @@ I love turning ideas into reliable backend systems, building RESTful APIs, and o
 ---
 
 ### 🌍 Find me around the web
-- 📬 Telegram: [@yourusername](https://t.me/yourusername)
+- 📬 Telegram: https://t.me/bekturro
 - 💼 LinkedIn: [linkedin.com/in/yourname](https://linkedin.com/in/yourname)
 - 🌱 Portfolio: [yourwebsite.com](https://yourwebsite.com)
 
