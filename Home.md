@@ -34,7 +34,7 @@ I love turning ideas into reliable backend systems, building RESTful APIs, and o
 ### 🌍 Find me around the web
 - 📬 Telegram: https://t.me/bekturro
 - 💼 LinkedIn: [linkedin.com/in/yourname](https://linkedin.com/in/yourname)
-- 🌱 Portfolio: [yourwebsite.com](https://yourwebsite.com)
+- Inctagrm: 
 
 ---
 
